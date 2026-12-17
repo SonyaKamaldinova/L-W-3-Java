@@ -20,7 +20,7 @@ public class ReportGenerator {
         out.append("Passengers generated: ").append(stats.getGenerated()).append('\n');
         out.append("Successfully transported: ").append(stats.getCompleted()).append('\n');
         out.append("Rejected: ").append(stats.getRejected()).append('\n');
-        out.append(String.format("Average wait time: %.2f мс%n", stats.getAverageWaitMs()));
+        out.append(String.format("Average wait time: %.2f ms%n", stats.getAverageWaitMs()));
         out.append("Maximum wait time: ").append(stats.getMaxWaitMs()).append(" ms\n\n");
         out.append("Elevator statistics\n");
         for (Elevator e : elevators) {
