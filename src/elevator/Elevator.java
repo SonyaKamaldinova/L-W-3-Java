@@ -113,8 +113,11 @@ public final class Elevator implements Runnable {
                 moved = true;
             }
             if (moved) {
-                try { Thread.sleep(travelTimeMs); }
-                catch (InterruptedException e) { if (!running) break; }
+                try {
+                    Thread.sleep(travelTimeMs);
+                } catch (InterruptedException e) {
+                    if (!running) break;
+                }
                 synchronized (monitor) {
                     int next = currentFloor + (direction == Direction.UP ? 1 : -1);
                     currentFloor = Math.max(1, Math.min(maxFloors, next));
