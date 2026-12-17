@@ -73,7 +73,6 @@ public final class Passenger {
 
     @Override
     public String toString() {
-        return "Passenger " + id + " (" + fromFloor + " → " + toFloor
-                + ", " + String.format("%.1f", weightKg) + " kg)";
+        return "Passenger " + id + " (" + fromFloor + " → " + toFloor + ", " + String.format("%.1f", weightKg) + " kg)";
     }
 }
