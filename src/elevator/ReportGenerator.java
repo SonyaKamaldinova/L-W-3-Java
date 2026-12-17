@@ -21,7 +21,7 @@ public class ReportGenerator {
         out.append("Successfully transported: ").append(stats.getCompleted()).append('\n');
         out.append("Rejected: ").append(stats.getRejected()).append('\n');
         out.append(String.format("Average wait time: %.2f мс%n", stats.getAverageWaitMs()));
-        out.append("Maximum wait time: ").append(stats.getMaxWaitMs()).append(" mс\n\n");
+        out.append("Maximum wait time: ").append(stats.getMaxWaitMs()).append(" ms\n\n");
         out.append("Elevator statistics\n");
         for (Elevator e : elevators) {
             out.append("Elevator ").append(e.getId()).append(": completed transports = ").append(e.getTrips()).append(", stops = ").append(e.getStops()).append(", passengers in the cabin upon completion = ").append(e.getOnboardCount()).append('\n');
